@@ -27,6 +27,6 @@ We build, manage and improve the digital side of a business, from its identity a
 
 Have a project, a collaboration in mind, or a system that needs improving? Start with what you have. We can work with your existing team and tools.
 
-[Start a conversation](https://www.onlydigitalteam.com/contact) · [hello@vedonyx.com](mailto:hello@vedonyx.com)
+[Start a conversation](https://www.onlydigitalteam.com/contact) · [hello@onlydigitalteam.com](mailto:hello@onlydigitalteam.com)
 
 [Meet the team](https://www.onlydigitalteam.com/team) · [LinkedIn](https://www.linkedin.com/company/onlydigitalteam/) · [Instagram](https://www.instagram.com/onlydigitalteam/)
