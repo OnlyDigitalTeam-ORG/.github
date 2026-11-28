@@ -1,22 +1,18 @@
-<p align="center">
-  <a href="https://www.onlydigitalteam.com/">
-    <img src="https://raw.githubusercontent.com/OnlyDigitalTeam-ORG/.github/main/assets/odt-mascot.webp" width="240" alt="Only Digital Team mascot wearing a red ODT hoodie" />
-  </a>
-</p>
+# Only Digital Team
 
-<h1 align="center">Only Digital Team</h1>
+<a href="https://www.onlydigitalteam.com/">
+  <img align="right" hspace="12" src="https://raw.githubusercontent.com/OnlyDigitalTeam-ORG/.github/main/assets/odt-mascot.webp" width="190" alt="Only Digital Team mascot wearing a red ODT hoodie" />
+</a>
 
-<p align="center"><strong>Everything digital. One team.</strong></p>
+**Everything digital. One team.**
 
-<p align="center">
-  <a href="https://www.onlydigitalteam.com/">Website</a> ·
-  <a href="https://www.onlydigitalteam.com/work">Our work</a> ·
-  <a href="https://www.onlydigitalteam.com/contact">Start a project</a>
-</p>
+[Website](https://www.onlydigitalteam.com/) · [Our work](https://www.onlydigitalteam.com/work) · [Start a project](https://www.onlydigitalteam.com/contact)
 
 We are the digital services agency under **Vedonyx**, based in **New Delhi, India**. We bring branding, development, marketing and automation together, with specialists working from one shared brief.
 
 We build, manage and improve the digital side of a business, from its identity and website to its content, customer journeys and internal systems.
+
+<br clear="all" />
 
 ## What we do
 
